@@ -1,0 +1,47 @@
+{
+  "case_id": "synthetic_001",
+  "coordinates": {
+    "unit": "m",
+    "x": "right",
+    "y": "down",
+    "area_basis": "wall_centerline"
+  },
+  "outline": {
+    "type": "Polygon",
+    "coordinates": [[[0.0, 0.0], [8.0, 0.0], [8.0, 6.0], [0.0, 6.0], [0.0, 0.0]]]
+  },
+  "rooms": [
+    {
+      "id": "R01",
+      "type": "LivingRoom",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[0.0, 0.0], [4.8, 0.0], [4.8, 3.4], [0.0, 3.4], [0.0, 0.0]]]
+      }
+    },
+    {
+      "id": "R02",
+      "type": "Bedroom",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[4.8, 0.0], [8.0, 0.0], [8.0, 3.4], [4.8, 3.4], [4.8, 0.0]]]
+      }
+    },
+    {
+      "id": "R03",
+      "type": "Kitchen",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[0.0, 3.4], [3.8, 3.4], [3.8, 6.0], [0.0, 6.0], [0.0, 3.4]]]
+      }
+    },
+    {
+      "id": "R04",
+      "type": "Bathroom",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[3.8, 3.4], [8.0, 3.4], [8.0, 6.0], [3.8, 6.0], [3.8, 3.4]]]
+      }
+    }
+  ]
+}

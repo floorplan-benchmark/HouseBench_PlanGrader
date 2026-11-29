@@ -1,0 +1,16 @@
+{
+  "version": "open_review/1.0",
+  "starting_score": 10,
+  "scoring_revision": "reviewer_selects_1_or_2/1.0",
+  "allowed_deductions": [1, 2],
+  "door_width_tolerance_m": 0.6,
+  "guidance_mode": "prompt_only/1.0",
+  "prompt_revision": "open_defect_review_en/1.0",
+  "review_structure": "holistic_defects/1.0",
+  "score_budget": "capped_two_per_room/1.0",
+  "max_output_tokens": null,
+  "timeout_seconds": 600,
+  "scope": "daily_residential_usability_and_meaningful_design_quality",
+  "context_representation": "room_polygons_and_opening_axes/1.0",
+  "deduplication": "reviewer_merges_same_cause_and_location;program_removes_exact_duplicates"
+}

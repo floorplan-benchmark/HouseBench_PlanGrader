@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "housebench-plangrader"
+version = "1.0.0"
+description = "Multi-dimensional objective and MLLM-as-a-judge evaluator for generated residential floor plans (D1-D6)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "shapely>=2.1.0",
+    "ortools>=9.9",
+    "Pillow>=10.0",
+    "scikit-image>=0.22",
+    "matplotlib>=3.8",
+    "rasterio>=1.3",
+    "affine>=2.4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+plangrader = "plangrader.cli:main"
+
+[tool.setuptools.packages.find]
+include = [
+    "plangrader*",
+    "preprocessing*",
+    "subjective_evaluation*",
+    "D1_gt_fidelity*",
+    "D2_requirement_satisfaction*",
+    "D3_room_rationality*",
+    "D4_spatial_organization*",
+    "D5_circulation_accessibility*",
+    "D6_daylight_ventilation*",
+]
+
+[tool.setuptools.package-data]
+preprocessing = ["similarity_semantics.json"]
+subjective_evaluation = ["open_review_policy.json"]

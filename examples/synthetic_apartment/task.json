@@ -1,0 +1,78 @@
+{
+  "task_id": "synthetic_001",
+  "coordinate_system": {
+    "x": "right",
+    "y": "down",
+    "unit": "m",
+    "north": {
+      "vector": [0, -1]
+    },
+    "bounds": [0.0, 0.0, 8.0, 6.0],
+    "absolute_grid": {
+      "rows": 15,
+      "columns": 15,
+      "index_base": 0,
+      "origin": "top_left"
+    }
+  },
+  "outline": {
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[0.0, 0.0], [8.0, 0.0], [8.0, 6.0], [0.0, 6.0], [0.0, 0.0]]]
+    },
+    "area_m2": 48.0
+  },
+  "entrance": {
+    "id": "E01",
+    "segment": [[1.0, 0.0], [2.0, 0.0]],
+    "width_m": 1.0,
+    "entry_room_id": "R01"
+  },
+  "room_counts": {
+    "living_room": 1,
+    "bedroom": 1,
+    "kitchen": 1,
+    "bathroom": 1
+  },
+  "rooms": [
+    {
+      "id": "R01",
+      "original_type": "living_room",
+      "area_m2": 17.5,
+      "absolute_position": {"row": 4, "column": 4}
+    },
+    {
+      "id": "R02",
+      "original_type": "bedroom",
+      "area_m2": 10.5,
+      "absolute_position": {"row": 4, "column": 12}
+    },
+    {
+      "id": "R03",
+      "original_type": "kitchen",
+      "area_m2": 10.0,
+      "absolute_position": {"row": 11, "column": 3}
+    },
+    {
+      "id": "R04",
+      "original_type": "bathroom",
+      "area_m2": 10.0,
+      "absolute_position": {"row": 11, "column": 11}
+    }
+  ],
+  "relations": {
+    "spatial_adjacent": [
+      ["R01", "R02"],
+      ["R01", "R03"],
+      ["R01", "R04"],
+      ["R02", "R04"],
+      ["R03", "R04"]
+    ]
+  },
+  "relative_positions": [
+    {"subject": "R01", "object": "R02", "relation": "left"},
+    {"subject": "R01", "object": "R03", "relation": "right-above"},
+    {"subject": "R02", "object": "R04", "relation": "right-above"},
+    {"subject": "R03", "object": "R04", "relation": "left"}
+  ]
+}

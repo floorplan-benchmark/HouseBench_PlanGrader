@@ -1,0 +1,118 @@
+{
+  "case_id": "synthetic_001",
+  "coordinates": {
+    "unit": "m",
+    "x": "right",
+    "y": "down",
+    "area_basis": "wall_centerline"
+  },
+  "opening_category": "doors_windows",
+  "outline": {
+    "type": "Polygon",
+    "coordinates": [[[0.0, 0.0], [8.0, 0.0], [8.0, 6.0], [0.0, 6.0], [0.0, 0.0]]]
+  },
+  "entrance": {
+    "opening_id": "O_entry",
+    "segment": [[1.0, 0.0], [2.0, 0.0]]
+  },
+  "rooms": [
+    {
+      "id": "R01",
+      "type": "LivingRoom",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[0.0, 0.0], [5.0, 0.0], [5.0, 3.5], [0.0, 3.5], [0.0, 0.0]]]
+      }
+    },
+    {
+      "id": "R02",
+      "type": "Bedroom",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[5.0, 0.0], [8.0, 0.0], [8.0, 3.5], [5.0, 3.5], [5.0, 0.0]]]
+      }
+    },
+    {
+      "id": "R03",
+      "type": "Kitchen",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[0.0, 3.5], [4.0, 3.5], [4.0, 6.0], [0.0, 6.0], [0.0, 3.5]]]
+      }
+    },
+    {
+      "id": "R04",
+      "type": "Bathroom",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[4.0, 3.5], [8.0, 3.5], [8.0, 6.0], [4.0, 6.0], [4.0, 3.5]]]
+      }
+    }
+  ],
+  "openings": [
+    {
+      "id": "O_entry",
+      "kind": "door",
+      "role": "entry",
+      "room_ids": ["R01"],
+      "segment": [[1.0, 0.0], [2.0, 0.0]],
+      "width_m": 1.0
+    },
+    {
+      "id": "O_d1",
+      "kind": "door",
+      "role": "interior",
+      "room_ids": ["R01", "R02"],
+      "segment": [[5.0, 1.2], [5.0, 2.2]],
+      "width_m": 1.0
+    },
+    {
+      "id": "O_d2",
+      "kind": "door",
+      "role": "interior",
+      "room_ids": ["R01", "R03"],
+      "segment": [[1.5, 3.5], [2.5, 3.5]],
+      "width_m": 1.0
+    },
+    {
+      "id": "O_d3",
+      "kind": "door",
+      "role": "interior",
+      "room_ids": ["R01", "R04"],
+      "segment": [[4.05, 3.5], [4.95, 3.5]],
+      "width_m": 0.9
+    },
+    {
+      "id": "O_w1",
+      "kind": "window",
+      "role": "exterior",
+      "room_ids": ["R01"],
+      "segment": [[0.0, 0.5], [0.0, 3.0]],
+      "width_m": 2.5
+    },
+    {
+      "id": "O_w2",
+      "kind": "window",
+      "role": "exterior",
+      "room_ids": ["R02"],
+      "segment": [[8.0, 0.7], [8.0, 2.7]],
+      "width_m": 2.0
+    },
+    {
+      "id": "O_w3",
+      "kind": "window",
+      "role": "exterior",
+      "room_ids": ["R03"],
+      "segment": [[1.0, 6.0], [2.5, 6.0]],
+      "width_m": 1.5
+    },
+    {
+      "id": "O_w4",
+      "kind": "window",
+      "role": "exterior",
+      "room_ids": ["R04"],
+      "segment": [[5.5, 6.0], [6.5, 6.0]],
+      "width_m": 1.0
+    }
+  ]
+}
