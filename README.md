@@ -5,10 +5,10 @@
 # HouseBench PlanGrader
 
 <p>
-  <a href="#overview"><img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b?logo=arxiv&logoColor=white" alt="arXiv Paper (Coming Soon)"></a>
-  <a href="https://housebench.qinsizhong.com/"><img src="https://img.shields.io/badge/Website-HouseBench-1f2937?logo=googlechrome&logoColor=white" alt="HouseBench Website"></a>
-  <a href="https://huggingface.co/datasets/nixuygnay/HouseBench_Taskbooks"><img src="https://img.shields.io/badge/Dataset-HouseBench__Taskbooks-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face Dataset: HouseBench_Taskbooks"></a>
-  <a href="#overview"><img src="https://img.shields.io/badge/YouTube-Coming%20Soon-FF0000?logo=youtube&logoColor=white" alt="YouTube Video (Coming Soon)"></a>
+  <a href="#overview"><img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b?style=flat&labelColor=f3f4f6&logo=arxiv&logoColor=b31b1b" alt="arXiv Paper (Coming Soon)"></a>
+  <a href="https://housebench.qinsizhong.com/"><img src="https://img.shields.io/badge/Website-HouseBench-2563eb?style=flat&labelColor=f3f4f6&logo=googlechrome&logoColor=2563eb" alt="HouseBench Website"></a>
+  <a href="https://huggingface.co/datasets/nixuygnay/HouseBench_Taskbooks"><img src="https://img.shields.io/badge/Dataset-HouseBench__Taskbooks-d97706?style=flat&labelColor=f3f4f6&logo=huggingface&logoColor=ff9d00" alt="Hugging Face Dataset: HouseBench_Taskbooks"></a>
+  <a href="#overview"><img src="https://img.shields.io/badge/YouTube-Coming%20Soon-ff0000?style=flat&labelColor=f3f4f6&logo=youtube&logoColor=ff0000" alt="YouTube Video (Coming Soon)"></a>
 </p>
 
 **Multi-dimensional geometric and MLLM-as-a-judge evaluation for generated 2D residential floor plans.**
