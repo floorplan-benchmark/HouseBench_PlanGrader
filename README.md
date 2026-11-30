@@ -5,11 +5,10 @@
 # HouseBench PlanGrader
 
 <p>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2ea44f" alt="License: MIT"></a>
-  <a href="#evaluation-dimensions"><img src="https://img.shields.io/badge/Metrics-D1--D6-e05d44" alt="Metrics D1-D6"></a>
-  <a href="https://developers.google.com/optimization"><img src="https://img.shields.io/badge/Solver-OR--Tools-4285F4?logo=google&logoColor=white" alt="OR-Tools"></a>
-  <a href="#development"><img src="https://img.shields.io/badge/Tests-pytest-0A9EDC?logo=pytest&logoColor=white" alt="Tests: pytest"></a>
+  <a href="#overview"><img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b?logo=arxiv&logoColor=white" alt="arXiv Paper (Coming Soon)"></a>
+  <a href="https://housebench.qinsizhong.com/"><img src="https://img.shields.io/badge/Website-HouseBench-1f2937?logo=googlechrome&logoColor=white" alt="HouseBench Website"></a>
+  <a href="https://huggingface.co/datasets/nixuygnay/HouseBench_Taskbooks"><img src="https://img.shields.io/badge/Dataset-HouseBench__Taskbooks-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face Dataset: HouseBench_Taskbooks"></a>
+  <a href="#overview"><img src="https://img.shields.io/badge/YouTube-Coming%20Soon-FF0000?logo=youtube&logoColor=white" alt="YouTube Video (Coming Soon)"></a>
 </p>
 
 **Multi-dimensional geometric and MLLM-as-a-judge evaluation for generated 2D residential floor plans.**
