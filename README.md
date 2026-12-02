@@ -20,7 +20,8 @@
   <a href="#subjective-mllm-review">MLLM Review</a> &nbsp;&middot;&nbsp;
   <a href="#usage">Usage</a> &nbsp;&middot;&nbsp;
   <a href="#input--output-reference">Reference</a> &nbsp;&middot;&nbsp;
-  <a href="#development">Development</a>
+  <a href="#development">Development</a> &nbsp;&middot;&nbsp;
+  <a href="#citation">Citation</a>
 </p>
 
 </div>
@@ -436,6 +437,21 @@ Run the test suite (fully offline, no API key needed):
 ```bash
 pip install -e ".[test]"
 pytest -v
+```
+
+---
+
+## Citation
+
+If PlanGrader or HouseBench helps your research, please cite the paper ([arXiv:2612.01873](https://arxiv.org/abs/2612.01873)):
+
+```bibtex
+@article{housebench2026,
+  title   = {HouseBench: Would You Live in a Generated Floor Plan?},
+  author  = {Yang, Yuxin and Qin, Sizhong and Zhuang, Wenjun and Cai, Qing and Liao, Wenjie and Lu, Xinzheng},
+  journal = {arXiv preprint arXiv:2612.01873},
+  year    = {2026}
+}
 ```
 
 ---
