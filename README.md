@@ -5,7 +5,7 @@
 # HouseBench PlanGrader
 
 <p>
-  <a href="#overview"><img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b?style=flat&labelColor=f3f4f6&logo=arxiv&logoColor=b31b1b" alt="arXiv Paper (Coming Soon)"></a>
+  <a href="https://arxiv.org/abs/2612.01873"><img src="https://img.shields.io/badge/arXiv-2612.01873-b31b1b?style=flat&labelColor=f3f4f6&logo=arxiv&logoColor=b31b1b" alt="arXiv: 2612.01873"></a>
   <a href="https://housebench.qinsizhong.com/"><img src="https://img.shields.io/badge/Website-HouseBench-2563eb?style=flat&labelColor=f3f4f6&logo=googlechrome&logoColor=2563eb" alt="HouseBench Website"></a>
   <a href="https://huggingface.co/datasets/nixuygnay/HouseBench_Taskbooks"><img src="assets/badge_hf_dataset.svg" alt="Hugging Face Dataset: HouseBench_Taskbooks"></a>
   <a href="https://youtu.be/RUr1Ji75U7U"><img src="https://img.shields.io/badge/YouTube-Video-ff0000?style=flat&labelColor=f3f4f6&logo=youtube&logoColor=ff0000" alt="YouTube Video"></a>
